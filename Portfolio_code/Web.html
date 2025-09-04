@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Nathan | Aspiring Data Analyst in Houston</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Houston-inspired palette: Astro Orange & Navy
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#e3542c',
+            dark: '#0c2340'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-gray-100">
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="fixed top-0 w-full bg-white/80 backdrop-blur-sm z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="text-2xl font-bold text-dark">Nathan</a>
+      <nav class="hidden md:flex space-x-8">
+        <a href="#about"   class="text-gray-700 hover:text-primary">About</a>
+        <a href="#skills"  class="text-gray-700 hover:text-primary">Skills</a>
+        <a href="#education" class="text-gray-700 hover:text-primary">Education</a>
+        <a href="#projects" class="text-gray-700 hover:text-primary">Projects</a>
+        <a href="#contact" class="text-gray-700 hover:text-primary">Contact</a>
+      </nav>
+      <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <nav id="mobile-menu" class="md:hidden hidden bg-white/95 backdrop-blur-md">
+      <div class="px-6 py-4 space-y-2">
+        <a href="#about"     class="block text-gray-700 hover:text-primary">About</a>
+        <a href="#skills"    class="block text-gray-700 hover:text-primary">Skills</a>
+        <a href="#education"class="block text-gray-700 hover:text-primary">Education</a>
+        <a href="#projects" class="block text-gray-700 hover:text-primary">Projects</a>
+        <a href="#contact"   class="block text-gray-700 hover:text-primary">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero"
+           class="h-screen flex items-center justify-center relative"
+           style="background-image: url('https://source.unsplash.com/1600x900/?houston,downtown,night'); background-size: cover; background-position: center;">
+    <div class="absolute inset-0 bg-gradient-to-r from-primary/75 to-dark/75"></div>
+    <div class="relative text-center px-6 text-white max-w-2xl">
+      <h1 class="text-5xl md:text-6xl font-extrabold mb-4">Aspiring Data Analyst<br>Rooted in Houston</h1>
+      <p class="text-lg md:text-xl mb-6 leading-relaxed">
+        Fresh from my analytics bootcamp, I turn raw data into clear insights—crafting dashboards and reports that drive business value in the Bayou City.
+      </p>
+      <a href="#projects"
+         class="inline-block bg-white text-primary font-semibold py-3 px-6 rounded-lg shadow-lg hover:bg-gray-100 transition">
+        See My Work
+      </a>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="pt-[calc(4rem+1px)] max-w-6xl mx-auto px-6">
+
+    <!-- ABOUT -->
+    <section id="about" class="py-16 scroll-mt-24">
+      <h2 class="text-3xl font-bold text-primary mb-4">About Me</h2>
+      <p class="text-gray-700 max-w-3xl leading-relaxed">
+        Hello! I’m Nathan, an entry-level data analyst based in Houston. I recently completed a data analytics bootcamp where I mastered SQL queries, data visualization in Tableau, and Python for data cleaning. I’m passionate about translating numbers into narratives that help teams make smarter decisions.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-16 scroll-mt-24">
+      <h2 class="text-3xl font-bold text-primary mb-8">Core Skills</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary text-center font-medium">SQL</div>
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary text-center font-medium">Python &amp; R</div>
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary text-center font-medium">Microsoft Office Suite</div>
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary text-center font-medium">Tableau </div>
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary text-center font-medium">Data Cleaning</div>
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary text-center font-medium">Storytelling &amp; Reporting</div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="py-16 scroll-mt-24">
+      <h2 class="text-3xl font-bold text-primary mb-8">Education &amp; Training</h2>
+      <div class="space-y-6">
+        <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-primary">
+          <h3 class="text-2xl font-semibold text-dark mb-2">Google Data Analytics Certification</h3>
+          <p class="text-gray-700 mb-1">Coursera – Completed August 2025</p>
+          <ul class="list-disc list-inside text-gray-700">
+            <li>Built interactive dashboards in Tableau</li>
+            <li>Transformed data into creative and efficient visualizations</li>
+            <li>Wrote complex SQL queries & database design</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-primary">
+          <h3 class="text-2xl font-semibold text-dark mb-2">B.A. in Entrepreneurship</h3>
+          <p class="text-gray-700 mb-1">Sam Houston State University – Graduated Aug 2023</p>
+          <ul class="list-disc list-inside text-gray-700">
+            <li>Relevant coursework: Statistics, Linear Algebra, Probability</li>
+            <li>Supply Chain project: Predictive modeling for local bike sales</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOUSTON GALLERY -->
+<section id="gallery" class="py-16 scroll-mt-24">
+  <h2 class="text-3xl font-bold text-primary mb-4">This Is Where I’m From</h2>
+  <p class="text-gray-700 mb-8 max-w-3xl">
+    Houston isn’t just where I live—it’s where I’ve grown, learned, and built the foundation for my career. Here’s a glimpse of the city that shaped me.
+  </p>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <img src="https://images.fineartamerica.com/images/artworkimages/mediumlarge/2/houston-skyscrapers-skyline-davel5957.jpg" 
+         alt="Houston skyscraper" 
+         class="w-full h-56 object-cover rounded-lg shadow-lg">
+    <img src="https://img.ctykit.com/cdn/tx-houston/images/tr:w-1800/lance-childersbuildings-park-skyline-outside-aerial-sky-field.jpg" 
+         alt="Houston bayou" 
+         class="w-full h-56 object-cover rounded-lg shadow-lg">
+    <img src="https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1536/mlb/kbrwjex0khgb3qfcqlau.jpg" 
+         alt="Minute Maid Park" 
+         class="w-full h-56 object-cover rounded-lg shadow-lg">
+  </div>
+</section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-16 scroll-mt-24">
+      <h2 class="text-3xl font-bold text-primary mb-8">Entry-Level Projects</h2>
+      <div class="space-y-8">
+
+        <div class="bg-white p-8 rounded-lg shadow-lg">
+          <h3 class="text-2xl font-semibold text-primary mb-3">Retail Sales Analysis</h3>
+          <p class="text-gray-700 mb-4">
+            Cleaned and analyzed a 10,000-row sales dataset in Python and Excel. Built interactive Tableau dashboards to highlight monthly trends and top-performing products.
+          </p>
+          <ul class="list-disc list-inside text-gray-700 space-y-1">
+            <li>Reduced data cleaning time by 40% with automated scripts</li>
+            <li>Identified a 15% seasonal uplift for promotional campaigns</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-8 rounded-lg shadow-lg">
+          <h3 class="text-2xl font-semibold text-primary mb-3">Customer Segmentation</h3>
+          <p class="text-gray-700 mb-4">
+            Used k-means clustering in Python to segment customers based on purchase history. Visualized clusters in Power BI to inform targeted marketing strategies.
+          </p>
+          <ul class="list-disc list-inside text-gray-700 space-y-1">
+            <li>Segmented 5,000 customers into three actionable groups</li>
+            <li>Provided strategic recommendations that improved engagement by 12%</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-16 scroll-mt-24">
+      <h2 class="text-3xl font-bold text-primary mb-4">Get in Touch</h2>
+      <p class="text-gray-700 mb-6">
+        I’m eager to launch my data analytics career—let’s connect about internships, entry-level roles, or collaborative projects in Houston.
+      </p>
+      <ul class="space-y-2 text-gray-700">
+        <li>Email: <a href="mailto:ngnull@outlook.com" class="text-primary hover:underline">ngnull@outlook.com</a></li>
+        <li>LinkedIn: <a href="https://linkedin.com/in/nathan-profile" class="text-primary hover:underline" target="_blank">linkedin.com/in/nathan-profile</a></li>
+        <li>GitHub: <a href="https://github.com/nathan" class="text-primary hover:underline" target="_blank">github.com/nathan</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-gray-400 py-6">
+    <div class="max-w-6xl mx-auto px-6 text-center">&copy; 2025 Nathan | Houston, TX</div>
+  </footer>
+
+  <!-- MOBILE NAV TOGGLE -->
+  <script>
+    document.getElementById('menu-toggle').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
